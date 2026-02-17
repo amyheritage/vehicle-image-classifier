@@ -35,12 +35,13 @@ const handleAnalyseImage =async () => {
 
   return (
     <div>
-      <h1>Upload an image to check your premiums </h1>
+      <h1>Upload a photo of your vehicle</h1>
       
       {/* Upload and loading */}
       {!result && (
         <>
         <input type="file"
+        className="input-field"
         onChange={(e) => {
         console.log('File selected:', e.target.files[0]);
         setSelectedImage(e.target.files[0]);
@@ -60,11 +61,12 @@ const handleAnalyseImage =async () => {
       {/* Successful return */}
       {result && result.success && (
         <div>
-                <p>Your vehicle has been identified as a {result.vehicleType}</p>
-                <p>Confidence: {(result.confidence * 100).toFixed(1)}%</p>
-                <p>Is this correct?</p>
-                <button onClick={() => setShowDropdown(false)}>Yes</button>
-                <button onClick={() => setShowDropdown(true)}>No</button>
+                <h1 className="results-title">We've identified your vehicle</h1>
+                <p className="vehicle-result-text">Your vehicle has been identified as a {result.vehicleType}</p>
+                <p className="confidence-text">Confidence: {(result.confidence * 100).toFixed(1)}%</p>
+                <p className="is-this-correct">Is this correct?</p>
+                <button className="yes-no-btn" onClick={() => setShowDropdown(false)}>Yes</button>
+                <button className="yes-no-btn" onClick={() => setShowDropdown(true)}>No</button>
             </div>
         )}
 
