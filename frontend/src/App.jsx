@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import ImageAnalysis from './components/ImageAnalysisClient'
+import ImageAnalysisType from './components/ImageAnalysisType'
+import ImageAnalysisModel from './components/ImageAnalysisModel'
 import './App.css'
 
 function App() {
@@ -8,7 +9,9 @@ function App() {
   return (
     <>
       <div>
-        <ImageAnalysis/>
+        <ImageAnalysisType/>
+        <br/>
+        <ImageAnalysisModel/>
      </div>
     </>
   )

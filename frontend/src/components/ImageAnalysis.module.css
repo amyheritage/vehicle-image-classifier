@@ -1,0 +1,173 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  background: #f8f8f8; 
+}
+
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #ffff;
+  border: none;
+  border-radius: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #35302d;
+  margin-bottom: 24px;
+text-align: center;
+}
+
+/* Upload */
+.inputField {
+  width: 90%;
+  padding: 14px;
+  border: 2px dashed #afc8dd;
+  border-radius: 8px;
+  background: #f7fbff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 20px;
+
+}
+
+.inputField:hover {
+  border-color: #1678c6;
+  background: #eef6ff;
+}
+
+/* Primary action btn */
+.findVehicleBtn{
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: none;
+  background: linear-gradient(180deg, #1f6fb2, #1a5f97);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.selectManually{
+  width: 50%;
+  padding: 16px;
+  border: none;
+  border-radius: none;
+  background: linear-gradient(180deg, #1f6fb2, #1a5f97);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.findVehicleBtn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(31, 111, 178, 0.25);
+}
+
+.findVehicleBtn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+/* Results */
+.resultsTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1678c6;
+  margin-bottom: 16px;
+}
+
+.vehicleResultText {
+  font-size: 18px;
+  color: #2e2e2e;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.vehicleTypeHighlight {
+  display: inline-block;
+  background: #1678c6;
+  color: white;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-size: 14px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+.confidenceText {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.isThisCorrect {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #2e2e2e;
+  text-align: center;
+}
+
+/* yes no Buttons */
+.yesNoBtn {
+  padding: 10px 30px;
+  margin-right: 12px;
+  border-radius: 6px;
+  border: 1px solid #1678c6;
+  background: white;
+  color: #1678c6;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: center;
+  justify-content: center;
+}
+
+.yesNoBtn:hover {
+  background: #1678c6;
+  color: white;
+}
+
+/* Dropdown */
+.selectDropdown {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border-radius: 8px;
+  border: 1px solid #afc8dd;
+  background: #f7fbff;
+  font-size: 15px;
+}
+
+.selectDropdown:focus {
+  outline: none;
+  border-color: #1678c6;
+  box-shadow: 0 0 0 3px rgba(31, 111, 178, 0.15);
+}
+
+/* Error / message text */
+.messageText {
+  margin-top: 20px;
+  color: #b91c1c;
+  font-weight: 500;
+}
+
+
