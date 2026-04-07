@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@azure-rest/ai-vision-image-analysis": "^1.0.0-beta.3",
+    "dotenv": "^17.3.1"
+  },
+  "name": "mission-1-amyaych",
+  "version": "1.0.0",
+  "description": "Replace me with an introduction to the project.",
+  "main": "index.js",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MR-2026-FT-Feb-L5ADV/mission-1-amyaych.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MR-2026-FT-Feb-L5ADV/mission-1-amyaych/issues"
+  },
+  "homepage": "https://github.com/MR-2026-FT-Feb-L5ADV/mission-1-amyaych#readme"
+}

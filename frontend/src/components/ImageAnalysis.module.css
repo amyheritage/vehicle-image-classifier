@@ -37,7 +37,7 @@ text-align: center;
   cursor: pointer;
   transition: all 0.2s ease;
   margin-bottom: 20px;
-
+  color: #35302d
 }
 
 .inputField:hover {
