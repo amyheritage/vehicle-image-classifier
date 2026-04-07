@@ -1,4 +1,4 @@
-# Turners Car Insurance — Vehicle AI Recognition
+# Vehicle AI Recognition
 
 A full-stack prototype built for Turners Car Insurance to streamline 
 vehicle quoting using AI image recognition. Developed as part of the 
